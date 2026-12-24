@@ -6,8 +6,8 @@
   --card: #f7fbe4;
   --accent: #2f5e1e;
   --accent-soft: #ffffff;
-  --pos: #23561a;
-  --pos-bg: #dff3c0;
+  --pos: #ffffff;
+  --pos-bg: #4abb38;
   --err: #b91c1c;
 }
 * { box-sizing: border-box; }
