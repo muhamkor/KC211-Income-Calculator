@@ -45,12 +45,6 @@ public.
 6. Build output directory: public.
 7. Save and Deploy. Every push redeploys and pull requests get preview URLs.
 
-## Local test
-
-    python3 -m http.server 8000 --directory public
-
-Open http://localhost:8000.
-
 ## Updating guideline data each year
 
 1. Add the new JSON files under public/data/median_income/{FPL,SMI,AMI}/.
