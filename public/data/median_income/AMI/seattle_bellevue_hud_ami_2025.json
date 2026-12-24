@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "type": "AMI",
+        "year": 2025,
+        "state": "Washington",
+        "region": "Seattle-Bellevue, WA HUD Metro FMR Area",
+        "high-housing-cost-area": true,
+        "last_checked": "2025-4-7",
+        "median_family_income": 157100
+    },
+    "area_median_income": {
+        "very_low_income_limits": {
+            "1": 55000,
+            "2": 62850,
+            "3": 70700,
+            "4": 78550,
+            "5": 84850,
+            "6": 91150,
+            "7": 97450,
+            "8": 103700
+        },
+        "extremely_low_income_limits": {
+            "1": 33050,
+            "2": 37750,
+            "3": 42450,
+            "4": 47150,
+            "5": 50950,
+            "6": 54700,
+            "7": 58500,
+            "8": 62250
+        },
+        "low_income_limits": {
+            "1": 84850,
+            "2": 96950,
+            "3": 109050,
+            "4": 121150,
+            "5": 130850,
+            "6": 140550,
+            "7": 150250,
+            "8": 159950
+        }
+    }
+  }
+

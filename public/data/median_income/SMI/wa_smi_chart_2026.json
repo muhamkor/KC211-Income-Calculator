@@ -1,0 +1,23 @@
+{
+    "metadata": {
+        "type": "SMI",
+        "year": 2026,
+        "state": "Washington",
+        "source": "https://www.dshs.wa.gov/esa/eligibility-z-manual-ea-z/state-median-income-chart",
+        "last_checked": "2026-5-15"
+    },
+    "state_median_income": {
+    	"1_person_family": 6098,
+    	"2_person_family": 7974,
+    	"3_person_family": 9851,
+    	"4_person_family": 11727,
+    	"5_person_family": 13603,
+    	"6_person_family": 15480,
+    	"7_person_family": 15831,
+    	"8_person_family": 16183,
+    	"9_person_family": 16535,
+    	"10_person_family": 16887,
+    	"additional_member_income": 352
+    }
+  }
+  

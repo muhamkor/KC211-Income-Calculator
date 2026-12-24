@@ -1,0 +1,43 @@
+{
+    "metadata": {
+        "type": "FPL",
+        "year": 2026,
+        "source": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+        "last_checked": "2026-1-27"
+    },
+    "poverty_guidelines": {
+        "POVERTY_GUIDELINES_FOR_48_STATES_AND_DC": {
+            "1_person_family": 15960,
+            "2_person_family": 21640,
+            "3_person_family": 27320,
+            "4_person_family": 33000,
+            "5_person_family": 38680,
+            "6_person_family": 44360,
+            "7_person_family": 50040,
+            "8_person_family": 55720,
+            "each_addtl_member": 5680
+      },
+        "POVERTY_GUIDELINES_FOR_ALASKA": {
+            "1_person_family_alaska": 19950,
+            "2_person_family_alaska": 27050,
+            "3_person_family_alaska": 34150,
+            "4_person_family_alaska": 41250,
+            "5_person_family_alaska": 48350,
+            "6_person_family_alaska": 55450,
+            "7_person_family_alaska": 62550,
+            "8_person_family_alaska": 69650,
+            "each_addtl_member_alaska": 7100
+      },
+        "POVERTY_GUIDELINES_FOR_HAWAII": {
+            "1_person_family_hawaii": 18360,
+            "2_person_family_hawaii": 24890,
+            "3_person_family_hawaii": 31420,
+            "4_person_family_hawaii": 37950,
+            "5_person_family_hawaii": 44480,
+            "6_person_family_hawaii": 51010,
+            "7_person_family_hawaii": 57540,
+            "8_person_family_hawaii": 64070,
+            "each_addtl_member_hawaii": 6530
+      }
+    }
+  }

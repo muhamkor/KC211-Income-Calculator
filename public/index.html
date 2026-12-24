@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KC211 Income Calculator</title>
+  <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Income Calculator</h1>
+      <p class="sub">King County 2-1-1 &middot; Estimates eligibility for commonly referred state and local assistance programs.</p>
+    </header>
+
+    <form id="calc-form" class="card" novalidate>
+      <p class="section-title">Client &amp; household</p>
+
+      <div class="field">
+        <label for="dob">Get age from DOB</label>
+        <input type="date" id="dob" name="dob" min="1900-01-01" />
+        <span class="age-display" id="age-result" aria-live="polite"></span>
+      </div>
+
+      <div class="field">
+        <label for="household_size">Household size</label>
+        <input type="number" id="household_size" name="household_size" min="1" max="99" inputmode="numeric" placeholder="#" />
+      </div>
+
+      <div class="field">
+        <label for="income_type">Income type</label>
+        <select id="income_type" name="income_type">
+          <option value="Monthly" selected>Monthly</option>
+          <option value="Annual">Annual</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="income_amount">Gross income</label>
+        <span class="money"><input type="text" id="income_amount" name="income_amount" inputmode="decimal" autocomplete="off" placeholder="0" /></span>
+      </div>
+
+      <p class="section-title" style="margin-top:18px">Optional fields for program eligibility</p>
+
+      <div class="field">
+        <span class="label">Children in household</span>
+        <label class="check" for="has_children">
+          <input type="checkbox" id="has_children" name="has_children" />
+          <span>Yes</span>
+        </label>
+      </div>
+
+      <div class="field">
+        <label for="monthly_rent">Monthly rent</label>
+        <span class="money"><input type="text" id="monthly_rent" name="monthly_rent" inputmode="decimal" autocomplete="off" placeholder="0" /></span>
+      </div>
+
+      <div class="buttons">
+        <button type="submit" class="calculate" id="calc-btn">Calculate</button>
+        <button type="button" class="reset" id="reset-btn">Reset</button>
+        <span class="helps">
+          <button type="button" aria-label="About this calculator">?</button>
+          <span class="bubble">
+            <strong>211 Income Calculator</strong><br />
+            Estimates the Area Median Income (AMI), the Federal Poverty Level (FPL), and the State Median Income (SMI) percentages from household size and gross monthly or annual income.
+            <br /><br />
+            AMI last updated: <span id="year-ami">&mdash;</span><br />
+            FPL last updated: <span id="year-fpl">&mdash;</span><br />
+            SMI last updated: <span id="year-smi">&mdash;</span>
+          </span>
+        </span>
+      </div>
+
+      <div class="error" id="error" role="alert"></div>
+    </form>
+
+    <div id="results" class="card results" aria-live="polite">
+      <p class="section-title">Estimated income measures</p>
+      <div class="measures">
+        <div class="measure"><div class="name">FPL</div><div class="value" id="res-fpl">&mdash;</div></div>
+        <div class="measure"><div class="name">SMI</div><div class="value" id="res-smi">&mdash;</div></div>
+        <div class="measure"><div class="name">AMI</div><div class="value" id="res-ami">&mdash;</div></div>
+      </div>
+      <h2>May be eligible for *</h2>
+      <div id="programs"></div>
+      <p class="fine">* Based on reported income. All estimates are preliminary and require that the KC211 specialist screen each household for additional criteria before completing referral.</p>
+    </div>
+
+    <footer>
+      <span id="footer-years"></span>
+    </footer>
+  </div>
+
+  <script src="calculator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
