@@ -12,6 +12,22 @@ browser; no Python/Flask server is needed.
 - public/app.js          - browser wiring / data loading
 - public/data/median_income/... - FPL, SMI and AMI guideline JSON files
 
+## If the Cloudflare project is a Worker (Workers Builds)
+
+Cloudflare Workers with static assets can serve `public/` directly. This repo
+includes a `wrangler.toml` for that. In the Worker's Settings -> Build:
+
+- Build command: (leave blank)
+- Deploy command: `npx wrangler deploy`
+
+Do NOT use `npx wrangler pages deploy ...` as the deploy command inside Workers
+Builds: the build's automatic token is scoped for Workers deploys, not the Pages
+API, and it fails with "Authentication error [code: 10000]".
+
+Alternatively create a proper Cloudflare Pages project (Workers & Pages ->
+Create -> Pages -> Connect to Git) with output directory `public` and no
+deploy command.
+
 ## Deploy with Wrangler (fastest)
 
     npx wrangler pages deploy public --project-name kc211-income-calculator
